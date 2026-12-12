@@ -413,3 +413,7 @@ Append `?debug` to the URL to expose the live objects on `window.__contour`:
   together with the renderer's device-pixel mapping.
 - **Audible transposition.** The display model already knows the offset. A
   pitch-shifted playback backend could read it from `useStudio().transpose`.
+
+## License
+
+[MIT](LICENSE) © 2026 llzchff
