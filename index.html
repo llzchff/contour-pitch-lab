@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>Contour · Vocal Pitch Lab</title>
+    <!-- file-redirect:start -->
+    <script>
+      // This file is the developer entry point: it only runs through `npm run dev`.
+      // Opened straight from disk (double-click), forward to the self-contained build.
+      if (location.protocol === 'file:') {
+        location.replace('Contour.html' + location.search + location.hash);
+        document.write('<plaintext hidden>'); // stop parsing, so the dev-only script below is never requested
+      }
+    </script>
+    <!-- file-redirect:end -->
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- Imported inline (not via src=) so browsers don't prefetch it when this file is opened from disk. -->
+    <script type="module">
+      import '/src/main.tsx';
+    </script>
+  </body>
+</html>
